@@ -18,10 +18,5 @@
   "result": {
     "id": "cookies_candy_and_cakes:gingerbread_dough",
     "count": 1
-  },
-  "remainder": {
-    "minecraft:honey_bottle": {
-      "item": "minecraft:glass_bottle"
-    }
   }
 }

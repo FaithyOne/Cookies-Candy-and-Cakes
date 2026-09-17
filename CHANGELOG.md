@@ -14,6 +14,13 @@ For the full changelog, please go to the [GitHub History][history] instead.
 - Added tooltips for all tools, ingredients and new items.
 - Improved recipe system with copper-based cookie cutters and reusable tools.
 - Reorganized item type structure for better code clarity.
+- Added gingerbread building blocks: stairs, slab, door, trapdoor, fence and fence gate.
+- Added frosted and chocolate drip gingerbread blocks, stairs and slabs with glazing that adapts to blocks placed on top.
+- Added licorice and dark chocolate building block sets.
+- Added sugar glass, candy corn glass, haunted sugar glass and chocolate spiderweb glass with panes.
+- Added Halloween decorations: candy corn block, Halloween candy bowl, glowing chocolate pumpkin, ghost marshmallow block and cursed cake.
+- Added black cat, gravestone, golem, vampire and werewolf statues.
+- Fixed tools not being returned after crafting by handling recipe remainders directly in mold, form cutter and baking tray items.
 
 ### v1.1.1
 

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "cookies_candy_and_cakes:chocolate"
+    },
+    "G": {
+      "item": "cookies_candy_and_cakes:gingerbread_block"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GCG",
+    "GGG"
+  ],
+  "result": {
+    "count": 8,
+    "id": "cookies_candy_and_cakes:chocolate_drip_gingerbread_block"
+  }
+}

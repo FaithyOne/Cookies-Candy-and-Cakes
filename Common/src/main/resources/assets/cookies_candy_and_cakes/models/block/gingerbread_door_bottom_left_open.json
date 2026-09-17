@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "cookies_candy_and_cakes:block/gingerbread_door_bottom",
+    "top": "cookies_candy_and_cakes:block/gingerbread_door_top"
+  }
+}

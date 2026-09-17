@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_inventory",
+  "textures": {
+    "texture": "cookies_candy_and_cakes:block/dark_chocolate_bricks"
+  }
+}

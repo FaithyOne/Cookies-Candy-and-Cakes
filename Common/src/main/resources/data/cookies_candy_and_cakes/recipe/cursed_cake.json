@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:cake"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    {
+      "item": "minecraft:purple_dye"
+    },
+    {
+      "item": "cookies_candy_and_cakes:chocolate"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:cursed_cake"
+  }
+}

@@ -32,6 +32,20 @@ public class BakingTrayItem extends Item {
     super(new Item.Properties());
   }
 
+  public boolean hasCraftingRemainingItem(ItemStack stack) {
+    return true;
+  }
+
+  public ItemStack getCraftingRemainingItem(ItemStack itemStack) {
+    return itemStack.copy();
+  }
+
+  // Fabric-specific hook (net.fabricmc.fabric.api.item.v1.FabricItem#getRecipeRemainder),
+  // injected onto all Item subclasses at runtime; Forge/NeoForge use the methods above instead.
+  public ItemStack getRecipeRemainder(ItemStack itemStack) {
+    return itemStack.copy();
+  }
+
   @Override
   public void appendHoverText(
       ItemStack itemStack,

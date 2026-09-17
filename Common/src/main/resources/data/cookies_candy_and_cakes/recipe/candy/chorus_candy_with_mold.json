@@ -17,12 +17,7 @@
       "item": "minecraft:water_bucket"
     },
     "M": {
-      "item": "cookies_candy_and_cakes:candy_mold",
-      "components": {
-        "minecraft:use_remainder": {
-          "id": "cookies_candy_and_cakes:candy_mold"
-        }
-      }
+      "item": "cookies_candy_and_cakes:candy_mold"
     }
   },
   "result": {

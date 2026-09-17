@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": { "item": "minecraft:bone" },
+    "S": { "item": "minecraft:stone_bricks" }
+  },
+  "pattern": [
+    " S ",
+    "SBS",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:gravestone_statue"
+  }
+}

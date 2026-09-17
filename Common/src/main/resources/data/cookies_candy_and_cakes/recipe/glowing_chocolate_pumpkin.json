@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "cookies_candy_and_cakes:chocolate"
+    },
+    "G": {
+      "item": "minecraft:glow_berries"
+    },
+    "P": {
+      "item": "minecraft:carved_pumpkin"
+    }
+  },
+  "pattern": [
+    " C ",
+    "CPG",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:glowing_chocolate_pumpkin"
+  }
+}

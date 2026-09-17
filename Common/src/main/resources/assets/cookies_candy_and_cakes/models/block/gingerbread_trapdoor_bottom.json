@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_trapdoor_bottom",
+  "textures": {
+    "texture": "cookies_candy_and_cakes:block/gingerbread_trapdoor"
+  }
+}

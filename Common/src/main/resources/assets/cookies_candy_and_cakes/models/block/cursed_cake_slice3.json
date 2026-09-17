@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/cake_slice3",
+  "textures": {
+    "particle": "cookies_candy_and_cakes:block/cursed_cake_side",
+    "bottom": "cookies_candy_and_cakes:block/cursed_cake_bottom",
+    "top": "cookies_candy_and_cakes:block/cursed_cake_top",
+    "side": "cookies_candy_and_cakes:block/cursed_cake_side",
+    "inside": "cookies_candy_and_cakes:block/cursed_cake_inner"
+  }
+}

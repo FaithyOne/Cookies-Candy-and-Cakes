@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "cookies_candy_and_cakes:block/gingerbread_block",
+    "top": "cookies_candy_and_cakes:block/gingerbread_block",
+    "side": "cookies_candy_and_cakes:block/gingerbread_block"
+  }
+}

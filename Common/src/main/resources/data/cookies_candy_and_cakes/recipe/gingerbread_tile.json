@@ -15,11 +15,6 @@
   ],
   "result": {
     "count": 1,
-    "id": "cookies_candy_and_cakes:gingerbread_tile",
-    "components": {
-      "minecraft:use_remainder": {
-        "id": "cookies_candy_and_cakes:square_cutter"
-      }
-    }
+    "id": "cookies_candy_and_cakes:gingerbread_tile"
   }
 }

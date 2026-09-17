@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": { "item": "minecraft:bone" },
+    "C": { "item": "minecraft:cobblestone" },
+    "D": { "item": "minecraft:brown_dye" }
+  },
+  "pattern": [
+    " B ",
+    "CDC",
+    "C C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:werewolf_statue"
+  }
+}

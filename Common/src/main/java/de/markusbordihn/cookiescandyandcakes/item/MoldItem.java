@@ -40,6 +40,12 @@ public class MoldItem extends Item {
     return itemStack.copy();
   }
 
+  // Fabric-specific hook (net.fabricmc.fabric.api.item.v1.FabricItem#getRecipeRemainder),
+  // injected onto all Item subclasses at runtime; Forge/NeoForge use the methods above instead.
+  public ItemStack getRecipeRemainder(ItemStack itemStack) {
+    return itemStack.copy();
+  }
+
   @Override
   public void appendHoverText(
       ItemStack itemStack,

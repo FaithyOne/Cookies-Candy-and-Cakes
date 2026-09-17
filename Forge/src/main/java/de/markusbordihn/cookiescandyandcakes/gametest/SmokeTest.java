@@ -37,4 +37,9 @@ public class SmokeTest {
         ModList.get().isLoaded(Constants.MOD_ID));
     helper.succeed();
   }
+
+  @GameTest(template = Constants.MOD_ID + ":gametest.3x3x3")
+  public void testGlazedGingerbreadStacking(GameTestHelper helper) {
+    GameTestHelpers.assertGlazedGingerbreadStacking(helper);
+  }
 }

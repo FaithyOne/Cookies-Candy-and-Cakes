@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": {
+      "item": "cookies_candy_and_cakes:dark_chocolate_bricks"
+    },
+    "D": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "pattern": [
+    " D ",
+    "BBB",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:black_cat_statue"
+  }
+}

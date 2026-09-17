@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cookies_candy_and_cakes:block/glowing_chocolate_pumpkin"
+    },
+    "facing=east": {
+      "model": "cookies_candy_and_cakes:block/glowing_chocolate_pumpkin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cookies_candy_and_cakes:block/glowing_chocolate_pumpkin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cookies_candy_and_cakes:block/glowing_chocolate_pumpkin",
+      "y": 270
+    }
+  }
+}

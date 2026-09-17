@@ -17,12 +17,7 @@
       "item": "minecraft:milk_bucket"
     },
     "F": {
-      "item": "cookies_candy_and_cakes:mini_cake_mold",
-      "components": {
-        "minecraft:use_remainder": {
-          "id": "cookies_candy_and_cakes:mini_cake_mold"
-        }
-      }
+      "item": "cookies_candy_and_cakes:mini_cake_mold"
     },
     "E": {
       "item": "minecraft:egg"

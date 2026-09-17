@@ -19,6 +19,9 @@
 
 package de.markusbordihn.cookiescandyandcakes.gametest;
 
+import de.markusbordihn.cookiescandyandcakes.block.GlazedGingerbreadBlock;
+import de.markusbordihn.cookiescandyandcakes.registry.ModBlocks;
+import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTestHelper;
 
 public class GameTestHelpers {
@@ -35,5 +38,18 @@ public class GameTestHelpers {
 
   public static void assertNotNull(GameTestHelper helper, String message, Object object) {
     assertTrue(helper, message, object != null);
+  }
+
+  public static void assertGlazedGingerbreadStacking(GameTestHelper helper) {
+    BlockPos lowerBlock = new BlockPos(1, 1, 1);
+    BlockPos upperBlock = lowerBlock.above();
+
+    helper.setBlock(lowerBlock, ModBlocks.FROSTED_GINGERBREAD_BLOCK);
+    helper.setBlock(upperBlock, ModBlocks.CHOCOLATE_DRIP_GINGERBREAD_BLOCK);
+    helper.assertBlockProperty(lowerBlock, GlazedGingerbreadBlock.COVERED, true);
+
+    helper.destroyBlock(upperBlock);
+    helper.assertBlockProperty(lowerBlock, GlazedGingerbreadBlock.COVERED, false);
+    helper.succeed();
   }
 }

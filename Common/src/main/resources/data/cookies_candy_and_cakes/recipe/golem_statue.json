@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "P": { "item": "minecraft:carved_pumpkin" },
+    "S": { "item": "minecraft:stone_bricks" }
+  },
+  "pattern": [
+    " P ",
+    "ISI",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:golem_statue"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": { "item": "minecraft:polished_blackstone_bricks" },
+    "R": { "item": "minecraft:red_dye" }
+  },
+  "pattern": [
+    " R ",
+    "BBB",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:vampire_statue"
+  }
+}

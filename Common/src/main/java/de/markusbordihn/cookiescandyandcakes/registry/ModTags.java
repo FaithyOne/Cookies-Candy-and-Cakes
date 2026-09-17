@@ -36,5 +36,9 @@ public class ModTags {
       TagKey.create(
           Registries.ITEM, ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "cookies"));
 
+  public static final TagKey<Item> CANDIES =
+      TagKey.create(
+          Registries.ITEM, ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "candies"));
+
   private ModTags() {}
 }

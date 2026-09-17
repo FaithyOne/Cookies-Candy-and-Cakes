@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": {
+      "item": "minecraft:purple_dye"
+    },
+    "G": {
+      "item": "cookies_candy_and_cakes:sugar_glass"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GDG",
+    "GGG"
+  ],
+  "result": {
+    "count": 8,
+    "id": "cookies_candy_and_cakes:haunted_sugar_glass"
+  }
+}

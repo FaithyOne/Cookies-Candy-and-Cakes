@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "H": {
+      "item": "minecraft:honeycomb"
+    },
+    "O": {
+      "item": "minecraft:orange_dye"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "OOO",
+    "HHH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "cookies_candy_and_cakes:candy_corn_block"
+  }
+}

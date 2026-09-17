@@ -1,0 +1,59 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "material": "cookies_candy_and_cakes:block/gravestone_statue",
+    "face": "cookies_candy_and_cakes:block/gravestone_statue_face",
+    "particle": "cookies_candy_and_cakes:block/gravestone_statue"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 3],
+      "to": [14, 2, 13],
+      "faces": {
+        "down": { "texture": "#material" },
+        "up": { "texture": "#material" },
+        "north": { "texture": "#material" },
+        "south": { "texture": "#material" },
+        "west": { "texture": "#material" },
+        "east": { "texture": "#material" }
+      }
+    },
+    {
+      "from": [4, 2, 5],
+      "to": [12, 12, 11],
+      "faces": {
+        "down": { "texture": "#material" },
+        "up": { "texture": "#material" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#face" },
+        "south": { "texture": "#material" },
+        "west": { "texture": "#material" },
+        "east": { "texture": "#material" }
+      }
+    },
+    {
+      "from": [5, 12, 5],
+      "to": [11, 14, 11],
+      "faces": {
+        "down": { "texture": "#material" },
+        "up": { "texture": "#material" },
+        "north": { "texture": "#material" },
+        "south": { "texture": "#material" },
+        "west": { "texture": "#material" },
+        "east": { "texture": "#material" }
+      }
+    },
+    {
+      "from": [6, 14, 5],
+      "to": [10, 15, 11],
+      "faces": {
+        "down": { "texture": "#material" },
+        "up": { "texture": "#material" },
+        "north": { "texture": "#material" },
+        "south": { "texture": "#material" },
+        "west": { "texture": "#material" },
+        "east": { "texture": "#material" }
+      }
+    }
+  ]
+}

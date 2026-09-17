@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "item": "cookies_candy_and_cakes:candy_corn_block"
+    },
+    "G": {
+      "item": "cookies_candy_and_cakes:sugar_glass"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GCG",
+    "GGG"
+  ],
+  "result": {
+    "count": 8,
+    "id": "cookies_candy_and_cakes:candy_corn_glass"
+  }
+}

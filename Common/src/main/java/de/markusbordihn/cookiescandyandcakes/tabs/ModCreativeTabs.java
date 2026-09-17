@@ -119,6 +119,48 @@ public final class ModCreativeTabs {
 
               // Blocks
               output.accept(ModBlockItems.GINGERBREAD_BLOCK.get());
+              output.accept(ModBlockItems.GINGERBREAD_STAIRS.get());
+              output.accept(ModBlockItems.GINGERBREAD_SLAB.get());
+              output.accept(ModBlockItems.GINGERBREAD_DOOR.get());
+              output.accept(ModBlockItems.GINGERBREAD_TRAPDOOR.get());
+              output.accept(ModBlockItems.GINGERBREAD_FENCE.get());
+              output.accept(ModBlockItems.GINGERBREAD_FENCE_GATE.get());
+              output.accept(ModBlockItems.FROSTED_GINGERBREAD_BLOCK.get());
+              output.accept(ModBlockItems.FROSTED_GINGERBREAD_STAIRS.get());
+              output.accept(ModBlockItems.FROSTED_GINGERBREAD_SLAB.get());
+              output.accept(ModBlockItems.CHOCOLATE_DRIP_GINGERBREAD_BLOCK.get());
+              output.accept(ModBlockItems.CHOCOLATE_DRIP_GINGERBREAD_STAIRS.get());
+              output.accept(ModBlockItems.CHOCOLATE_DRIP_GINGERBREAD_SLAB.get());
+              output.accept(ModBlockItems.CANDY_CORN_BLOCK.get());
+              output.accept(ModBlockItems.HALLOWEEN_CANDY_BOWL.get());
+              output.accept(ModBlockItems.GLOWING_CHOCOLATE_PUMPKIN.get());
+              output.accept(ModBlockItems.LICORICE_BLOCK.get());
+              output.accept(ModBlockItems.LICORICE_STAIRS.get());
+              output.accept(ModBlockItems.LICORICE_SLAB.get());
+              output.accept(ModBlockItems.LICORICE_FENCE.get());
+              output.accept(ModBlockItems.LICORICE_FENCE_GATE.get());
+              output.accept(ModBlockItems.GHOST_MARSHMALLOW_BLOCK.get());
+              output.accept(ModBlockItems.CURSED_CAKE.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_BRICKS.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_BRICK_STAIRS.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_BRICK_SLAB.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_DOOR.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_TRAPDOOR.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_FENCE.get());
+              output.accept(ModBlockItems.DARK_CHOCOLATE_FENCE_GATE.get());
+              output.accept(ModBlockItems.SUGAR_GLASS.get());
+              output.accept(ModBlockItems.SUGAR_GLASS_PANE.get());
+              output.accept(ModBlockItems.CANDY_CORN_GLASS.get());
+              output.accept(ModBlockItems.CANDY_CORN_GLASS_PANE.get());
+              output.accept(ModBlockItems.HAUNTED_SUGAR_GLASS.get());
+              output.accept(ModBlockItems.HAUNTED_SUGAR_GLASS_PANE.get());
+              output.accept(ModBlockItems.CHOCOLATE_SPIDERWEB_GLASS.get());
+              output.accept(ModBlockItems.CHOCOLATE_SPIDERWEB_GLASS_PANE.get());
+              output.accept(ModBlockItems.BLACK_CAT_STATUE.get());
+              output.accept(ModBlockItems.GRAVESTONE_STATUE.get());
+              output.accept(ModBlockItems.GOLEM_STATUE.get());
+              output.accept(ModBlockItems.VAMPIRE_STATUE.get());
+              output.accept(ModBlockItems.WEREWOLF_STATUE.get());
 
               // Cookie Jars
               output.accept(ModBlockItems.PUMPKIN_HEAD_COOKIE_JAR.get());

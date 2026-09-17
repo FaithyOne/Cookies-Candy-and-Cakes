@@ -1,0 +1,10 @@
+﻿{
+  "variants": {
+    "covered=false": {
+      "model": "cookies_candy_and_cakes:block/frosted_gingerbread_block"
+    },
+    "covered=true": {
+      "model": "cookies_candy_and_cakes:block/frosted_gingerbread_block_covered"
+    }
+  }
+}

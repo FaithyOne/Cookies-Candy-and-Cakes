@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "cookies_candy_and_cakes:item/ingredients/vanilla_bean"
-  }
-}

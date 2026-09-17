@@ -34,6 +34,48 @@ public class ModBlockItems {
 
   // Food Block Items
   public static Supplier<BlockItem> GINGERBREAD_BLOCK;
+  public static Supplier<BlockItem> GINGERBREAD_STAIRS;
+  public static Supplier<BlockItem> GINGERBREAD_SLAB;
+  public static Supplier<BlockItem> GINGERBREAD_DOOR;
+  public static Supplier<BlockItem> GINGERBREAD_TRAPDOOR;
+  public static Supplier<BlockItem> GINGERBREAD_FENCE;
+  public static Supplier<BlockItem> GINGERBREAD_FENCE_GATE;
+  public static Supplier<BlockItem> FROSTED_GINGERBREAD_BLOCK;
+  public static Supplier<BlockItem> FROSTED_GINGERBREAD_STAIRS;
+  public static Supplier<BlockItem> FROSTED_GINGERBREAD_SLAB;
+  public static Supplier<BlockItem> CHOCOLATE_DRIP_GINGERBREAD_BLOCK;
+  public static Supplier<BlockItem> CHOCOLATE_DRIP_GINGERBREAD_STAIRS;
+  public static Supplier<BlockItem> CHOCOLATE_DRIP_GINGERBREAD_SLAB;
+  public static Supplier<BlockItem> CANDY_CORN_BLOCK;
+  public static Supplier<BlockItem> HALLOWEEN_CANDY_BOWL;
+  public static Supplier<BlockItem> GLOWING_CHOCOLATE_PUMPKIN;
+  public static Supplier<BlockItem> LICORICE_BLOCK;
+  public static Supplier<BlockItem> LICORICE_STAIRS;
+  public static Supplier<BlockItem> LICORICE_SLAB;
+  public static Supplier<BlockItem> LICORICE_FENCE;
+  public static Supplier<BlockItem> LICORICE_FENCE_GATE;
+  public static Supplier<BlockItem> GHOST_MARSHMALLOW_BLOCK;
+  public static Supplier<BlockItem> CURSED_CAKE;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_BRICKS;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_BRICK_STAIRS;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_BRICK_SLAB;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_DOOR;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_TRAPDOOR;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_FENCE;
+  public static Supplier<BlockItem> DARK_CHOCOLATE_FENCE_GATE;
+  public static Supplier<BlockItem> SUGAR_GLASS;
+  public static Supplier<BlockItem> SUGAR_GLASS_PANE;
+  public static Supplier<BlockItem> CANDY_CORN_GLASS;
+  public static Supplier<BlockItem> CANDY_CORN_GLASS_PANE;
+  public static Supplier<BlockItem> HAUNTED_SUGAR_GLASS;
+  public static Supplier<BlockItem> HAUNTED_SUGAR_GLASS_PANE;
+  public static Supplier<BlockItem> CHOCOLATE_SPIDERWEB_GLASS;
+  public static Supplier<BlockItem> CHOCOLATE_SPIDERWEB_GLASS_PANE;
+  public static Supplier<BlockItem> BLACK_CAT_STATUE;
+  public static Supplier<BlockItem> GRAVESTONE_STATUE;
+  public static Supplier<BlockItem> GOLEM_STATUE;
+  public static Supplier<BlockItem> VAMPIRE_STATUE;
+  public static Supplier<BlockItem> WEREWOLF_STATUE;
 
   private ModBlockItems() {}
 
