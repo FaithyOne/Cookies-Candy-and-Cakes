@@ -66,13 +66,6 @@ You decide how wild or relaxed your journey will be!
 - All features and effects can be individually adjusted in the mod configs.
 - For sensitive players: Darkness effects and dramatic sounds can easily be disabled.
 
-## 🧠 AI Assistance
-
-AI-assisted tools are used to improve documentation, translations, and repetitive code sections.
-This allows more time to be spent on feature development, maintenance, and long-term support.
-All technical concepts, gameplay logic, and final assets are created manually.
-See [AI ASSISTANCE](AI_ASSISTANCE.md) for full details.
-
 ## 👥 Team
 
 - **OneFaithy** - Graphics and initial code development
