@@ -21,6 +21,8 @@ For the full changelog, please go to the [GitHub History][history] instead.
 - Added Halloween decorations: candy corn block, Halloween candy bowl, glowing chocolate pumpkin, ghost marshmallow block and cursed cake.
 - Added black cat, gravestone, golem, vampire and werewolf statues.
 - Fixed tools not being returned after crafting by handling recipe remainders directly in mold, form cutter and baking tray items.
+- Fixed missing German translations for glow berry, melon, pumpkin, slime sugar and sweet berry cookies.
+- Added game tests for tool remainders, block placement and loot tables, and translations.
 
 ### v1.1.1
 

@@ -40,4 +40,19 @@ public class SmokeTest {
   public void testGlazedGingerbreadStacking(GameTestHelper helper) {
     GameTestHelpers.assertGlazedGingerbreadStacking(helper);
   }
+
+  @GameTest(template = Constants.MOD_ID + ":gametest.3x3x3")
+  public void testToolsReturnedAfterCrafting(GameTestHelper helper) {
+    GameTestHelpers.assertToolsReturnedAfterCrafting(helper);
+  }
+
+  @GameTest(template = Constants.MOD_ID + ":gametest.3x3x3")
+  public void testBlocksArePlaceableAndDropLoot(GameTestHelper helper) {
+    GameTestHelpers.assertBlocksArePlaceableAndDropLoot(helper);
+  }
+
+  @GameTest(template = Constants.MOD_ID + ":gametest.3x3x3")
+  public void testTranslationsAreComplete(GameTestHelper helper) {
+    GameTestHelpers.assertTranslationsAreComplete(helper);
+  }
 }
